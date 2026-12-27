@@ -24,6 +24,7 @@
 | `samples/mind_navi_sample.json` | 全項目入りのダミーデータ |
 | `tests/` | 自動テスト（`python -m unittest discover tests`） |
 | `CHANGELOG.md` | 変更履歴 |
+| `health_navi/` | **Mind_Navi とは関係のない独立したアプリ**（体調管理 Health_Navi。説明・仕様は `health_navi/README.md`）。Mind_Navi に組み込まない・プログラムもデータも共有しない（2026-12-27 Dr. Ishida の指示） |
 
 ## 作業のルール（必ず守る）
 1. **方針の変更は先に確認する**。`docs/SPEC.md` の「4. UI・デザインのルール」「6. 決定事項」と異なる実装をする場合は、実装前に Dr. Ishida に確認する。
